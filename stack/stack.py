@@ -173,7 +173,7 @@ class HlsStack(Stack):
             self,
             "MetricsLogGroup",
             log_group_name=METRIC_LOG_GROUP_NAME,
-            retention=aws_logs.RetentionDays.THREE_MONTHS,
+            retention=aws_logs.RetentionDays.ONE_YEAR,
             removal_policy=RemovalPolicy.RETAIN,
         )
 
