@@ -46,6 +46,7 @@ def submit_job(granule_id):
                 {"name": "LASRC_AUX_DIR", "value": aux_dir},
                 {"name": "DEBUG_BUCKET", "value": f"hls-debug-output/{run_id}"},
                 {"name": "OMP_NUM_THREADS", "value": "2"},
+                {"name": "RAYON_NUM_THREADS", "value": "2"},
                 {"name": "REPLACE_EXISTING", "value": "replace"},
                 {
                     "name": "GCC_ROLE_ARN",

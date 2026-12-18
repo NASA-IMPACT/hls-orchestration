@@ -109,6 +109,10 @@ class SentinelStepFunction(BatchStepFunction):
                                     "Name": "OMP_NUM_THREADS",
                                     "Value": "2",
                                 },
+                                {
+                                    "Name": "RAYON_NUM_THREADS",
+                                    "Value": "2",
+                                },
                             ],
                         },
                     },
