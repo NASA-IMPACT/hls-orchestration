@@ -66,6 +66,7 @@ def submit_ac_job(scene_id, path, row, year):
                 {"name": "OUTPUT_BUCKET", "value": f"hls-debug-output/{run_id}"},
                 {"name": "INPUT_BUCKET", "value": inputbucket},
                 {"name": "OMP_NUM_THREADS", "value": "2"},
+                {"name": "RAYON_NUM_THREADS", "value": "2"},
                 {"name": "REPLACE_EXISTING", "value": "replace"},
                 {"name": "USE_ORIG_AERO", "value": "--use_orig_aero"},
             ],
